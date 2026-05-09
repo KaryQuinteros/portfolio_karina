@@ -1,385 +1,861 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mi Portfolio</title>
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-    />
-  </head>
-  <body>
-    <div class="particles" id="particles"></div>
 
-    <nav class="navbar navbar-expand-lg navbar-dark contenedor-nav-principal">
-      <div class="container-fluid">
-        <a
-          class="navbar-brand titulo-principal m-0"
-          href="#hola"
-          style="font-size: 2rem"
-        ></a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div
-          class="collapse navbar-collapse justify-content-center"
-          id="navbarNav"
-        >
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link btn-nav" href="#conocimientos"
-                >CONOCIMIENTOS</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link btn-nav" href="#proyectos">PROYECTOS</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link btn-nav" href="#contacto">CONTACTO</a>
-            </li>
-          </ul>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portfolio</title>
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@600&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+
+<body>
+  <div class="particles" id="particles"></div>
+
+  <nav class="navbar navbar-expand-lg contenedor-nav-principal">
+    <div class="container-fluid bento-nav-inner">
+      <a class="navbar-brand logo-container" href="#hola">
+        <span class="logo-bg-text">KQ</span>
+        <span class="logo-text">KaryDev</span>
+      </a>
+      <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link btn-nav" href="#hola">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn-nav" href="#experiencia">Experiencia</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn-nav" href="#proyectos">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn-nav" href="#hola">Sobre Mí</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn-nav" href="#contacto">Contacto</a>
+          </li>
+        </ul>
+        <div class="ms-auto d-flex align-items-center">
+          <button id="theme-toggle" class="btn-theme" aria-label="Cambiar tema">
+            <i class="fas fa-sun"></i>
+          </button>
         </div>
       </div>
-    </nav>
+    </div>
+  </nav>
 
-    <main>
-      <section class="seccion margin-section-presentacion" id="hola">
-        <div class="contenido-presentacion">
-          <div>
-            <p class="seccion-presentacion-saludo">¡Hola! Soy</p>
-            <h1 class="titulo-principal">Karina Quinteros</h1>
-            <p class="seccion-presentacion-descripcion">
-              Estudiante de la Tecnicatura Superior en Desarrollo de Software.
-              Apasionada por la tecnología, me considero una persona curiosa,
-              siempre en busca de nuevos desafíos que me impulsen a mejorar
-              continuamente y a expandir mis conocimientos.
-            </p>
-            <div class="contenedor-botones">
-              <a class="link-seccion-presentacion" href="#proyectos"
-                >LO QUE HAGO</a>
-              <a class="btn-cv" href="https://drive.google.com/file/d/1Re2NxeYL9JZ7gvibJfqeghF75wMgLHxo/view?usp=sharing" target="_blank" rel="noopener">
-                <i class="fa fa-file-pdf-o"></i> Ver mi CV
-              </a>
-            </div> 
-          </div>
-          <div>
-            <div class="contenedor-imagen-principal">
-              <img
-                src="img/imagen_portada.jpg"
-                alt="Portfolio"
-                class="imagen-principal"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+  <main class="bento-container" id="hola">
 
-      <section class="seccion color-fondo-seccion-skills" id="conocimientos">
-        <div class="contenedor-seccion-skills">
-          <h2>Mis Conocimientos</h2>
-          <p>
-            Estos son los conocimientos que voy adquiriendo a lo largo<br />
-            de este hermoso camino de desafíos y aprendizajes.
-          </p>
-          <div class="contenedor-skills">
-            <div class="skills">
-              <div style="font-size: 3rem; margin-bottom: 1rem">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
-                  alt="HTML5"
-                  width="38"
-                  height="38"
-                />
-              </div>
-              <p>HTML</p>
-            </div>
-            <div class="skills">
-              <div style="font-size: 3rem; margin-bottom: 1rem">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-                  alt="Css"
-                  width="38"
-                  height="38"
-                />
-              </div>
-              <p>CSS</p>
-            </div>
-            <div class="skills">
-              <div style="font-size: 3rem; margin-bottom: 1rem">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-                  alt=" JavaScript"
-                  width="38"
-                  height="38"
-                />
-              </div>
-              <p>JavaScript</p>
-            </div>
-            <div class="skills">
-              <div style="font-size: 3rem; margin-bottom: 1rem">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
-                  alt="Python"
-                  width="38"
-                  height="38"
-                />
-              </div>
-              <p>Python</p>
-            </div>
-            <div class="skills">
-              <div style="font-size: 3rem; margin-bottom: 1rem">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-                  alt="Git"
-                  width="38"
-                  height="38"
-                />
-              </div>
-              <p>Git</p>
-            </div>
-            <div class="skills">
-              <div style="font-size: 3rem; margin-bottom: 1rem">
-                <img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
-                  alt="GitHub"
-                  width="38"
-                  height="38"
-                />
-              </div>
-              <p>GitHub</p>
-            </div>
-          </div>
-        </div>
-      </section>
+    <!-- Hero Section (Dos Columnas) -->
+    <section class="hero-section"
+      style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4rem; padding-top: 4rem;">
 
-      <section class="seccion" id="proyectos">
-        <div>
-          <h2>Mis proyectos</h2>
-          <p class="texto-seccion-proyectos">
-            En esta sección podés visualizar mis desarrollos<br />
-            más recientes.
-          </p>
-
-          <div class="contenedor-cards-proyectos">
-            <a
-              href="https://github.com/KaryQuinteros/Portfolio"
-              class="cards-proyectos"
-              target="_blank"
-            >
-              <div style="font-size: 4rem; margin-bottom: 1rem">💼</div>
-              <p>Portfolio</p>
-              <div class="card-desc">
-                Sitio web personal diseñado para mostrar proyectos, habilidades
-                y experiencia. Cuenta con un diseño adaptable a diferentes
-                dispositivos.
-              </div>
-            </a>
-
-            <a
-              href="https://github.com/ProCoders-ISPC/sistemas-operativos"
-              class="cards-proyectos"
-              target="_blank"
-            >
-              <div style="font-size: 4rem; margin-bottom: 1rem">🛠️</div>
-              <p>Toolkit-linux</p>
-              <div class="card-desc">
-                Conjunto de scripts Bash para monitorear y gestionar procesos en
-                servidores Linux, facilitando la detección y control de consumo
-                excesivo de recursos de forma rápida y segura.
-              </div>
-            </a>
-
-            <a
-              href="https://github.com/Innovacoders-devs/ArgBroker"
-              class="cards-proyectos"
-              target="_blank"
-            >
-              <div style="font-size: 4rem; margin-bottom: 1rem">💰</div>
-              <p>ArgBroker</p>
-              <div class="card-desc">
-                Aplicación de consola en Python que permite a los usuarios crear
-                cuentas, iniciar sesión, consultar cotizaciones de acciones en
-                tiempo real, gestionar su portafolio y realizar operaciones de
-                compra y venta en el mercado bursátil argentino.
-              </div>
-            </a>
-
-            <a
-              href="https://github.com/ProCoders-ISPC/ProfeSort"
-              class="cards-proyectos"
-              target="_blank"
-            >
-              <div style="font-size: 4rem; margin-bottom: 1rem">📚</div>
-              <p>ProfeSort</p>
-              <div class="card-desc">
-                Sistema digital integral desarrollado por ProCoders para el Plan
-                FinEs, que optimiza la gestión administrativa y académica de
-                estudiantes, docentes y materias, facilitando procesos y
-                apoyando la toma de decisiones con datos confiables.
-              </div>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <blockquote class="seccion color-fondo-cita">
-        <div class="contenedor-cita">
-          <i aria-hidden="true" class="fa fa-quote-right"></i>
-          <div class="texto-cita">
-            <p>
-              El éxito no se mide por lo alto que hayas llegado, sino por
-              cuántas veces te levantaste después de caer.<br />
-              Never give up!
-            </p>
-          </div>
-          <p class="nombre-autor-cita">Autor desconocido</p>
-        </div>
-      </blockquote>
-      <section class="seccion-contacto-formulario" id="contacto">
-        <div class="contact-content">
-          <h2 class="contact-title">¡Conectemos!</h2>
-          <p class="contact-subtitle">
-            Siempre estoy buscando nuevos desafíos y oportunidades para crecer
-            como desarrolladora
-          </p>
-        </div>
-        <div class="cta-text">
-          💡 <strong>¿Tenés una idea innovadora?</strong><br />
-          Me encanta trabajar en proyectos que combinen creatividad y
-          tecnología. ¡Hablemos sobre cómo podemos hacerla realidad juntos!
-        </div>
-
-        <div class="social-grid">
-          <a
-            href="https://www.linkedin.com/in/karina-quinteros-690953121/"
-            class="social-card linkedin"
-            target="_blank"
-          >
-            <div class="social-icon">
-              <i class="fab fa-linkedin"></i>
-            </div>
-            <div class="social-name">LinkedIn</div>
-            <div class="social-handle">Perfil profesional</div>
-          </a>
-
-          <a
-            href="https://github.com/KaryQuinteros"
-            class="social-card github"
-            target="_blank"
-          >
-            <div class="social-icon">
-              <i class="fab fa-github"></i>
-            </div>
-            <div class="social-name">GitHub</div>
-            <div class="social-handle">Mis proyectos</div>
-          </a>
-
-          <a
-            href="https://wa.me/5493547459003?text=%C2%A1Hola%20Karina!%20Estuve%20viendo%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20conversar%20con%20vos%20sobre%20una%20posible%20colaboraci%C3%B3n."
-            class="social-card whatsapp pulse"
-            target="_blank"
-          >
-            <div class="social-icon">
-              <i class="fab fa-whatsapp"></i>
-            </div>
-            <div class="social-name">WhatsApp</div>
-            <div class="social-handle">Charlemos!</div>
-          </a>
-
-          <a
-            href="mailto:karinaq38@gmail.com"
-            class="social-card email"
-            target="_blank"
-          >
-            <div class="social-icon">
-              <i class="fas fa-envelope"></i>
-            </div>
-            <div class="social-name">Email</div>
-            <div class="social-handle">Contacto directo</div>
-          </a>
-        </div>
-        <p class="footer-message">
-          "El mejor momento para comenzar fue ayer, el segundo mejor momento es
-          ahora"
+      <div class="about-content" style="flex: 1; min-width: 350px;">
+        <h1 class="title-main" style="text-align: left;">Karina Quinteros</h1>
+        <h2 style="font-size: 1.4rem; color: var(--text-primary); margin-bottom: 1rem; font-weight: 600;">Frontend
+          Developer con conocimientos en Backend</h2>
+        <p class="description" style="margin-bottom: 2rem; text-align: left; max-width: 600px;">
+          Construyo interfaces web atractivas y funcionales con HTML, CSS, JavaScript y Vue.
+          Experiencia en entornos de desarrollo integrales utilizando herramientas como Docker, Python, PHP y bases de
+          datos.
         </p>
-      </section>
-    </main>
-
-    <footer class="seccion color-fondo-footer">
-      <div class="contenedor-footer">
-        <div class="lista-redes-sociales-footer">
-          <ul>
-            <li>
-              <a
-                aria-label="github"
-                href="https://github.com/KaryQuinteros"
-                target="_blank"
-              >
-                <i class="fa fa-github"></i>
-              </a>
-            </li>
-            <li>
-              <a
-                aria-label="linkedin"
-                href="https://www.linkedin.com/in/karina-quinteros-690953121/"
-                target="_blank"
-              >
-                <i class="fa fa-linkedin"></i>
-              </a>
-            </li>
-          </ul>
+        <div class="btn-group-custom" style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;">
+          <a class="btn-primary-solid" href="#contacto">Contáctame</a>
+          <a class="btn-primary-solid" href="#proyectos">Ver Proyectos</a>
+          <a class="btn-primary-solid"
+            href="https://drive.google.com/file/d/1Re2NxeYL9JZ7gvibJfqeghF75wMgLHxo/view?usp=sharing" target="_blank"
+            rel="noopener">Descargar CV</a>
         </div>
-        <p>Hecho con 💜 por Karina Quinteros</p>
       </div>
-    </footer>
 
-    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="js/bubbles.js"></script>
-    <script>
-      function createParticles() {
-        const particlesContainer = document.getElementById("particles");
-        const particleCount = 50;
+      <!-- Conocimientos Flotantes (Derecha) -->
+      <div class="floating-skills"
+        style="flex: 1; min-width: 300px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; justify-items: center; align-items: center;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"
+          title="HTML5" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"
+          title="CSS3" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+          alt="JavaScript" title="JavaScript" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="Vue"
+          title="Vue.js" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+          alt="Tailwind" title="Tailwind CSS" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP"
+          title="PHP" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"
+          title="Python" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"
+          title="Docker" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"
+          title="Git" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"
+          title="GitHub" />
+      </div>
+    </section>
 
-        for (let i = 0; i < particleCount; i++) {
-          const particle = document.createElement("div");
-          particle.className = "particle";
-          particle.style.left = Math.random() * 100 + "%";
-          particle.style.top = Math.random() * 100 + "%";
-          particle.style.animationDelay = Math.random() * 6 + "s";
-          particle.style.animationDuration = Math.random() * 3 + 3 + "s";
-          particlesContainer.appendChild(particle);
-        }
+    <!-- Experiencia -->
+    <section class="experience-section" id="experiencia" style="grid-column: span 12; margin-top: 2rem;">
+      <div class="text-center" style="margin-bottom: 2rem;">
+        <h2 class="section-title title-gradient" style="margin: 0;">Experiencia</h2>
+      </div>
+
+      <div class="bento-card glass-effect"
+        style="max-width: 800px; margin: 0 auto; padding: 2.5rem;">
+
+        <div class="exp-header" style="display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.5rem;">
+          <i class="fas fa-briefcase" style="color: #ff6b6b; font-size: 1.3rem;"></i>
+          <h3 style="font-size: 1.3rem; font-weight: 700; margin: 0; color: var(--text-primary);">Desarrolladora Web — Plataforma
+            Educativa</h3>
+        </div>
+
+        <div style="margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 0.3rem;">
+          <p style="color: var(--text-secondary); margin: 0; font-size: 0.95rem;">Campus Mariana Casella</p>
+          <p style="color: #4ecdc4; font-size: 0.85rem; margin: 0; font-weight: 600;"><i class="far fa-calendar-alt"
+              style="margin-right: 5px;"></i> Feb 2026 – Actualidad</p>
+        </div>
+
+        <p style="color: var(--text-primary); font-weight: 500; font-size: 0.95rem; margin-bottom: 1.5rem;">
+          Plataforma de enseñanza de programación con usuarios reales.
+        </p>
+
+        <div class="tech-pills" style="margin-bottom: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          <span
+            style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 8px; padding: 0.4rem 1rem; font-size: 0.8rem; color: var(--text-primary); font-weight: 600;">Vue</span>
+          <span
+            style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 8px; padding: 0.4rem 1rem; font-size: 0.8rem; color: var(--text-primary); font-weight: 600;">Laravel</span>
+          <span
+            style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 8px; padding: 0.4rem 1rem; font-size: 0.8rem; color: var(--text-primary); font-weight: 600;">PostgreSQL</span>
+          <span
+            style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 8px; padding: 0.4rem 1rem; font-size: 0.8rem; color: var(--text-primary); font-weight: 600;">Neon</span>
+        </div>
+
+        <ul
+          style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7; padding-left: 1.2rem; margin: 0;">
+          <li style="margin-bottom: 0.5rem;">Mantenimiento y evolución de producto en producción.</li>
+          <li style="margin-bottom: 0.5rem;">Desarrollo de nuevas funcionalidades con Vue.js.</li>
+          <li style="margin-bottom: 0.5rem;">Integración con backend en Laravel (PHP) mediante APIs REST.</li>
+          <li style="margin-bottom: 0.5rem;">Gestión de datos en PostgreSQL utilizando Neon.</li>
+          <li style="margin-bottom: 0.5rem;">Implementación de flujos críticos: onboarding, activación de cuentas y
+            progreso.</li>
+          <li style="margin-bottom: 0.5rem;">Mejora de experiencia de usuario mediante estados dinámicos y feedback
+            visual.</li>
+          <li style="margin-bottom: 0.5rem;">Debugging y resolución de incidencias en entorno productivo.</li>
+          <li style="margin-bottom: 0.5rem;">Trabajo colaborativo con Git y flujo en GitHub (Issues, Projects) para
+            gestión de tareas y seguimiento.</li>
+          <li style="margin-bottom: 0;">Uso de Docker para levantar entorno local de backend y asegurar consistencia de
+            desarrollo.</li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- Proyectos (Contenedor invisible, las tarjetas son los proyectos) -->
+    <section class="projects-section" id="proyectos">
+      <div class="text-center" style="margin-bottom: 3rem;">
+        <h2 class="section-title title-gradient" style="margin-bottom: 0.5rem;">Mis Proyectos</h2>
+        <p style="color: var(--text-secondary); font-size: 1.1rem; max-width: 650px; margin: 0 auto;">
+          Una colección de trabajos donde integro lógica backend y diseño frontend para desarrollar soluciones
+          funcionales, optimizadas y escalables.
+        </p>
+      </div>
+      <div class="projects-grid">
+
+        <a href="#" class="project-card glass-effect" data-bs-toggle="modal" data-bs-target="#modal-academia">
+          <div class="project-image" style="background: url('img/academia.jpg') center/cover no-repeat;">
+          </div>
+          <div class="project-content">
+            <h3>Campus Academia Mariana Casella</h3>
+            <p>Plataforma educativa fullstack orientada a la enseñanza de programación con usuarios reales.</p>
+          </div>
+          <div class="project-footer">
+            <span class="ver-mas">Ver más</span>
+          </div>
+        </a>
+
+        <a href="#" class="project-card glass-effect" data-bs-toggle="modal" data-bs-target="#modal-portfolio">
+          <div class="project-image" style="background: url('img/portfolio.jpg') center/cover no-repeat;">
+          </div>
+          <div class="project-content">
+            <h3>Portfolio</h3>
+            <p>Sitio web personal diseñado para mostrar proyectos, habilidades y experiencia. Diseño adaptable.</p>
+          </div>
+          <div class="project-footer">
+            <span class="ver-mas">Ver más</span>
+          </div>
+        </a>
+
+
+        <a href="#" class="project-card glass-effect" data-bs-toggle="modal" data-bs-target="#modal-argbroker">
+          <div class="project-image" style="background: url('img/ArgBroker.jpg') center/cover no-repeat;">
+          </div>
+          <div class="project-content">
+            <h3>ArgBroker</h3>
+            <p>Aplicación de consola en Python para gestionar portafolios y operaciones en el mercado bursátil.</p>
+          </div>
+          <div class="project-footer">
+            <span class="ver-mas">Ver más</span>
+          </div>
+        </a>
+
+        <a href="#" class="project-card glass-effect" data-bs-toggle="modal" data-bs-target="#modal-profesort">
+          <div class="project-image" style="background: url('img/profesort.jpg') center/cover no-repeat;">
+          </div>
+          <div class="project-content">
+            <h3>ProfeSort</h3>
+            <p>Sistema digital integral para el Plan FinEs, que optimiza la gestión administrativa y académica.</p>
+          </div>
+          <div class="project-footer">
+            <span class="ver-mas">Ver más</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" style="grid-column: span 12; margin-top: 4rem; margin-bottom: 2rem;">
+      <div class="text-center" style="margin-bottom: 3rem;">
+        <h2 class="section-title title-gradient" style="margin: 0;">Sobre Mí</h2>
+      </div>
+      
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+          <img src="img/imagen_portada.jpg" alt="Karina Quinteros"
+            style="width: 100%; max-width: 280px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
+        </div>
+        <div class="col-md-8">
+          <div class="description-text">
+            <p>
+              Soy Frontend Developer con enfoque en construir productos digitales funcionales, claros y escalables. Trabajo principalmente con JavaScript, TypeScript, React y Next.js aplicando buenas prácticas de desarrollo, estructura mantenible y atención a la experiencia de usuario.
+            </p>
+            <p>
+              Tengo experiencia integrando APIs, componentizando UI y coordinando entregas con Git y flujos de colaboración.
+            </p>
+            <p>
+              Vengo del diseño, lo que me permite entender el producto más allá del código: desempeño atención al rendimiento, consistencia visual y estándares de accesibilidad. Actualmente busco integrarme a un equipo donde pueda aportar valor desde el primer día, asumir nuevos desafíos y seguir creciendo profesionalmente en el ecosistema tech.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto (Layout 2 Columnas para aprovechar pantalla) -->
+    <section class="contact-section" id="contacto" style="grid-column: span 12; margin-top: 4rem; margin-bottom: 2rem;">
+      <div class="row align-items-center">
+        
+        <!-- Columna Izquierda: Textos y Redes -->
+        <div class="col-lg-6 mb-5 mb-lg-0 text-center text-lg-start" style="padding-right: 2rem;">
+          <h2 class="section-title title-gradient" style="margin-bottom: 1rem; text-align: left;">¡Conectemos!</h2>
+          <p class="contact-subtitle" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 2rem;">
+            ¿Tenés una idea innovadora? Hablemos sobre cómo hacerla realidad. Ya sea para desarrollar un producto desde cero o mejorar uno existente, estoy lista para aportar valor.
+            <br><br>
+            <span style="color: #4ecdcf; font-weight: 600; font-size: 1.25rem;">Disponible para trabajo remoto y proyectos freelance.</span>
+          </p>
+        </div>
+
+        <!-- Columna Derecha: Formulario de Mensaje Rápido -->
+        <div class="col-lg-6">
+          <div class="quick-contact-box glass-effect" style="width: 100%; text-align: left; padding: 2.5rem; border-radius: 24px; border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow);">
+            <h3 style="font-size: 1.4rem; margin-bottom: 1.5rem; color: var(--text-primary); font-weight: 600;">Escríbeme un mensaje directo</h3>
+            
+            <div style="margin-bottom: 1.5rem;">
+              <label for="quickContact" style="display: block; margin-bottom: 0.5rem; color: var(--text-secondary); font-size: 0.95rem;">Nombre y teléfono</label>
+              <input type="text" id="quickContact" placeholder="Ej: Juan Pérez, 3547..." style="width: 100%; background: var(--input-bg); border: 1px solid var(--input-border); border-radius: 12px; padding: 1rem; color: var(--text-primary); outline: none; transition: all 0.3s ease;">
+            </div>
+
+            <div style="margin-bottom: 1.5rem;">
+              <label for="quickIdea" style="display: block; margin-bottom: 0.5rem; color: var(--text-secondary); font-size: 0.95rem;">¿En qué te puedo ayudar?</label>
+              <textarea id="quickIdea" rows="4" placeholder="Ej: Necesito una aplicación web para gestionar mi negocio..." style="width: 100%; background: var(--input-bg); border: 1px solid var(--input-border); border-radius: 12px; padding: 1rem; color: var(--text-primary); outline: none; resize: none; transition: all 0.3s ease;"></textarea>
+            </div>
+            
+            <button onclick="sendQuickMessage()" class="btn-primary-solid hover-scale" style="width: 100%; border: none; cursor: pointer; padding: 1rem; border-radius: 12px; font-weight: 600; font-size: 1.1rem; display: flex; justify-content: center; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, #4ecdcf, #ff7f7f); color: white; transition: all 0.3s ease;">
+              Enviar por WhatsApp <i class="fab fa-whatsapp" style="font-size: 1.3rem;"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="margin-top: 4rem; padding: 2rem 0; border-top: 1px solid rgba(0,0,0,0.5); width: 100%;">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Izquierda: Logo y Enlaces -->
+        <div class="col-md-4 text-center text-md-start mb-3 mb-md-0 d-flex flex-column align-items-center align-items-md-start justify-content-center">
+          <a class="logo-container" href="#hola" style="text-decoration: none; transform: scale(0.9); transform-origin: left center; margin-bottom: 0.2rem;">
+            <span class="logo-bg-text">KQ</span>
+            <span class="logo-text">KaryDev</span>
+          </a>
+          <div style="font-size: 0.85rem; padding-left: 1rem; font-weight: 500;">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#modal-privacidad" class="footer-link">Política de privacidad</a>
+            <span style="color: var(--text-secondary); opacity: 0.3; margin: 0 0.5rem;">|</span>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#modal-terminos" class="footer-link">Términos y condiciones</a>
+          </div>
+        </div>
+        
+        <!-- Centro: Iconos Animados -->
+        <div class="col-md-4 text-center mb-3 mb-md-0" style="display: flex; justify-content: center; gap: 1.8rem;">
+          <a href="https://www.linkedin.com/in/karina-quinteros-690953121/" target="_blank" 
+            style="color: #4ecdcf; font-size: 1.4rem; transition: all 0.3s ease; display: inline-block;" 
+            onmouseover="this.style.color='#ff7f7f'; this.style.transform='translateY(-5px) scale(1.1)';" 
+            onmouseout="this.style.color='#4ecdcf'; this.style.transform='translateY(0) scale(1)';">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/KaryQuinteros" target="_blank" 
+            style="color: #4ecdcf; font-size: 1.4rem; transition: all 0.3s ease; display: inline-block;" 
+            onmouseover="this.style.color='#ff7f7f'; this.style.transform='translateY(-5px) scale(1.1)';" 
+            onmouseout="this.style.color='#4ecdcf'; this.style.transform='translateY(0) scale(1)';">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:karinaq38@gmail.com" target="_blank" 
+            style="color: #4ecdcf; font-size: 1.4rem; transition: all 0.3s ease; display: inline-block;" 
+            onmouseover="this.style.color='#ff7f7f'; this.style.transform='translateY(-5px) scale(1.1)';" 
+            onmouseout="this.style.color='#4ecdcf'; this.style.transform='translateY(0) scale(1)';">
+            <i class="far fa-envelope"></i>
+          </a>
+        </div>
+        
+        <!-- Derecha: Copyright -->
+        <div class="col-md-4 text-center text-md-end mt-4 mt-md-0">
+          <span style="color: var(--text-secondary); font-size: 0.9rem; font-weight: 500;">&copy; 2026 KaryDev. Todos los derechos reservados.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: Detalles del Proyecto Academia -->
+  <div class="modal fade modal-portfolio" id="modal-academia" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content glass-effect"
+        style="border: 1px solid rgba(78, 205, 196, 0.3); border-radius: 20px; overflow: hidden; background: var(--glass-bg);">
+        <div class="modal-body p-0">
+          <!-- Header (Título y subtítulo) -->
+          <div class="p-4 p-md-5 border-bottom d-flex justify-content-between align-items-start"
+            style="border-color: var(--glass-border) !important;">
+            <div>
+              <h2 class="title-gradient"
+                style="font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem; display: inline-block;">Campus Academia
+                Mariana Casella — Sistema de Desafíos</h2>
+              <p style="font-size: 1.1rem; color: var(--text-secondary); margin: 0;">Plataforma educativa fullstack
+                orientada a la enseñanza de programación con usuarios reales.</p>
+            </div>
+            <button type="button" class="btn-close btn-close-white ms-3 mt-1" data-bs-dismiss="modal" aria-label="Close"
+              style="flex-shrink: 0;"></button>
+          </div>
+
+          <!-- Contenido Principal a dos columnas -->
+          <div class="row g-0">
+
+            <!-- Sidebar Izquierdo -->
+            <div class="col-lg-4 p-4 p-md-5 border-end sidebar-left"
+              style="border-color: var(--glass-border) !important;">
+
+              <!-- Imagen Placeholder -->
+              <img src="img/academia.jpg" alt="Campus Academia"
+                style="width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: top; border-radius: 12px; margin-bottom: 2rem; border: 1px solid var(--glass-border);">
+
+              <div class="mb-4">
+                <p class="mb-2"><strong style="color: var(--text-primary);">Tipo:</strong> <span
+                    style="color: var(--text-secondary);">Aplicación Web Fullstack / E-learning</span></p>
+                <p class="mb-2"><strong style="color: var(--text-primary);">Estado:</strong> <span
+                    style="color: var(--text-secondary);">En producción / Usuarios reales</span></p>
+                <p class="mb-2"><strong style="color: var(--text-primary);">Stack:</strong> <span
+                    style="color: var(--text-secondary);">Vue.js · Laravel · PostgreSQL · Tailwind CSS</span></p>
+              </div>
+
+              <hr style="border-color: var(--glass-border); margin: 1.5rem 0;">
+
+              <div class="mb-4">
+                <h4 class="title-gradient" style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">Mi rol
+                </h4>
+                <p style="color: var(--text-primary);">Fullstack Developer</p>
+              </div>
+
+              <hr style="border-color: var(--glass-border); margin: 1.5rem 0;">
+
+              <div class="mb-4">
+                <h4 class="title-gradient" style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">Tecnologías
+                  utilizadas</h4>
+                <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                  <div class="tech-detail-pill"><span class="tech-name">VUE.JS</span> — INTERFACES DINÁMICAS Y REACTIVAS
+                  </div>
+                  <div class="tech-detail-pill"><span class="tech-name">LARAVEL</span> — BACKEND ROBUSTO Y APIS SEGURAS
+                  </div>
+                  <div class="tech-detail-pill"><span class="tech-name">POSTGRESQL</span> — GESTIÓN DE DATOS
+                    RELACIONALES COMPLEJA</div>
+                  <div class="tech-detail-pill"><span class="tech-name">TAILWIND CSS</span> — DISEÑO VISUAL CONSISTENTE
+                    Y RÁPIDO</div>
+                  <div class="tech-detail-pill"><span class="tech-name">GIT & GITHUB</span> — GESTIÓN DE TAREAS Y
+                    CONTROL DE VERSIONES</div>
+                </div>
+              </div>
+
+              <a href="https://campus.marianacasella.com/desafio-express" target="_blank"
+                class="btn-primary-solid w-100 justify-content-center mt-3" style="font-size: 1.1rem;">Ver Proyecto en
+                Vivo</a>
+
+            </div>
+
+            <!-- Contenido Derecho -->
+            <div class="col-lg-8 p-4 p-md-5">
+
+              <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Objetivo</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem; margin-bottom: 1rem;">Modernizar y escalar la experiencia de aprendizaje:</p>
+                    <ul class="custom-bullet-list">
+                      <li>Desafíos interactivos</li>
+                      <li>Panel de progreso</li>
+                      <li>Gestión de datos PostgreSQL</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Proceso</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem; margin-bottom: 1rem;">Creación de funcionalidades críticas:</p>
+                    <ul class="custom-numbered-list">
+                      <li>Componentes Vue.js</li>
+                      <li>APIs REST Laravel</li>
+                      <li>Optimización SQL</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row g-4">
+                <!-- Resultado -->
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Resultado</h3>
+                    <p style="color: var(--text-primary); margin-bottom: 1rem;">Una plataforma estable y escalable que
+                      actualmente sirve a la comunidad de la academia con éxito.</p>
+                    <ul class="custom-check-list">
+                      <li>Mejora significativa en el engagement de los estudiantes</li>
+                      <li>Reducción de incidencias técnicas en el seguimiento de progreso</li>
+                      <li>Arquitectura modular que permite el crecimiento continuo del producto</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Responsabilidades -->
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Responsabilidades</h3>
+                    <ul class="custom-arrow-list">
+                      <li>Desarrollo de nuevas funcionalidades en el frontend con Vue.js</li>
+                      <li>Mantenimiento y evolución de la API en Laravel</li>
+                      <li>Gestión y optimización de base de datos en PostgreSQL</li>
+                      <li>Debugging y resolución de incidencias en entorno productivo</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Quote Box -->
+              <div class="quote-box-inner mt-4 mb-4">
+                "El proyecto destaca por su estabilidad en producción y la fluidez de la experiencia del estudiante,
+                logrando un producto educativo de alta calidad técnica y funcional."
+              </div>
+
+              <!-- Botón Cerrar Abajo -->
+              <div class="text-end mt-4 pt-3 border-top" style="border-color: var(--glass-border) !important;">
+                <button type="button" class="btn btn-primary-solid" data-bs-dismiss="modal">Volver</button>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Portfolio -->
+  <div class="modal fade modal-portfolio" id="modal-portfolio" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content glass-effect"
+        style="border: 1px solid rgba(78, 205, 196, 0.3); border-radius: 20px; overflow: hidden; background: var(--glass-bg);">
+        <div class="modal-body p-0">
+          <div class="p-4 p-md-5 border-bottom d-flex justify-content-between align-items-start"
+            style="border-color: var(--glass-border) !important;">
+            <div>
+              <h2 class="title-gradient"
+                style="font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem; display: inline-block;">Portfolio
+                Personal</h2>
+              <p style="font-size: 1.1rem; color: var(--text-secondary); margin: 0;">Sitio web personal diseñado para
+                mostrar proyectos, habilidades y experiencia. Diseño adaptable.</p>
+            </div>
+            <button type="button" class="btn-close btn-close-white ms-3 mt-1" data-bs-dismiss="modal" aria-label="Close"
+              style="flex-shrink: 0;"></button>
+          </div>
+          <div class="row g-0">
+            <div class="col-lg-4 p-4 p-md-5 border-end sidebar-left"
+              style="border-color: var(--glass-border) !important;">
+              <img src="img/portfolio.jpg" alt="Portfolio Personal"
+                style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; margin-bottom: 2rem; border: 1px solid var(--glass-border);">
+              <div class="mb-4">
+                <p
+                  style="color: var(--text-secondary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">
+                  Rol</p>
+                <p style="color: var(--text-primary);">Desarrolladora Web (Frontend)</p>
+              </div>
+              <hr style="border-color: var(--glass-border); margin: 1.5rem 0;">
+              <div class="mb-4">
+                <h4 class="title-gradient" style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">Tecnologías
+                  utilizadas</h4>
+                <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                  <div class="tech-detail-pill"><span class="tech-name">HTML</span> — ESTRUCTURA SEMÁNTICA</div>
+                  <div class="tech-detail-pill"><span class="tech-name">CSS</span> — ESTILOS Y ANIMACIONES CUSTOM</div>
+                  <div class="tech-detail-pill"><span class="tech-name">JAVASCRIPT</span> — INTERACTIVIDAD Y DOM</div>
+                  <div class="tech-detail-pill"><span class="tech-name">BOOTSTRAP</span> — SISTEMA DE GRILLAS</div>
+                </div>
+              </div>
+              <a href="https://github.com/KaryQuinteros/Portfolio" target="_blank"
+                class="btn-primary-solid w-100 justify-content-center mt-3" style="font-size: 1.1rem;">Ver Repositorio
+                en GitHub</a>
+            </div>
+            <div class="col-lg-8 p-4 p-md-5">
+              <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                  <div class="bento-box-inner">
+                    <h3 class="bento-title-inner title-gradient">Objetivo</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem;">Desarrollar una vitrina digital premium y responsiva que refleje habilidades técnicas y atención al detalle estético.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bento-box-inner">
+                    <h3 class="bento-title-inner title-gradient">Proceso</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem;">Implementación de un sistema de temas dinámico (Light/Dark), uso de variables CSS para consistencia y optimización de assets.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Resultados</h3>
+                    <ul class="custom-check-list">
+                      <li>Interfaz fluida y persistente</li>
+                      <li>Modales de alta fidelidad</li>
+                      <li>Optimización del 100% en Lighthouse</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Responsabilidades</h3>
+                    <ul class="custom-arrow-list">
+                      <li>Diseño Visual (UX/UI)</li>
+                      <li>Lógica de Tematización</li>
+                      <li>Maquetación Semántica</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="quote-box-inner mt-4 mb-4">
+                "Un portafolio es la carta de presentación de un desarrollador; debe ser funcional, estéticamente
+                agradable y reflejar atención al detalle."
+              </div>
+              <div class="text-end mt-4 pt-3 border-top" style="border-color: var(--glass-border) !important;">
+                <button type="button" class="btn btn-primary-solid" data-bs-dismiss="modal">Volver</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL: ArgBroker -->
+  <div class="modal fade modal-portfolio" id="modal-argbroker" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content glass-effect"
+        style="border: 1px solid rgba(78, 205, 196, 0.3); border-radius: 20px; overflow: hidden; background: var(--glass-bg);">
+        <div class="modal-body p-0">
+          <div class="p-4 p-md-5 border-bottom d-flex justify-content-between align-items-start"
+            style="border-color: var(--glass-border) !important;">
+            <div>
+              <h2 class="title-gradient"
+                style="font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem; display: inline-block;">ArgBroker —
+                Simulador Bursátil</h2>
+              <p style="font-size: 1.1rem; color: var(--text-secondary); margin: 0;">Aplicación de consola en Python
+                para gestionar portafolios y operaciones en el mercado bursátil.</p>
+            </div>
+            <button type="button" class="btn-close btn-close-white ms-3 mt-1" data-bs-dismiss="modal" aria-label="Close"
+              style="flex-shrink: 0;"></button>
+          </div>
+          <div class="row g-0">
+            <div class="col-lg-4 p-4 p-md-5 border-end sidebar-left"
+              style="border-color: var(--glass-border) !important;">
+              <img src="img/ArgBroker.jpg" alt="ArgBroker"
+                style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; margin-bottom: 2rem; border: 1px solid var(--glass-border);">
+              <div class="mb-4">
+                <p
+                  style="color: var(--text-secondary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">
+                  Rol</p>
+                <p style="color: var(--text-primary);">Desarrolladora (Equipo Innovacoders)</p>
+              </div>
+              <hr style="border-color: var(--glass-border); margin: 1.5rem 0;">
+              <div class="mb-4">
+                <h4 class="title-gradient" style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">Tecnologías
+                  utilizadas</h4>
+                <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                  <div class="tech-detail-pill"><span class="tech-name">PYTHON</span> — LÓGICA DE NEGOCIO</div>
+                  <div class="tech-detail-pill"><span class="tech-name">MYSQL</span> — BASES DE DATOS</div>
+                  <div class="tech-detail-pill"><span class="tech-name">MVC & DAO</span> — PATRONES DE DISEÑO</div>
+                </div>
+              </div>
+              <a href="https://github.com/Innovacoders-devs/ArgBroker" target="_blank"
+                class="btn-primary-solid w-100 justify-content-center mt-3" style="font-size: 1.1rem;">Ver Repositorio
+                en GitHub</a>
+            </div>
+            <div class="col-lg-8 p-4 p-md-5">
+              <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                  <div class="bento-box-inner">
+                    <h3 class="bento-title-inner title-gradient">Objetivo</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem;">Crear una aplicación robusta que permita a los inversores registrar cuentas y gestionar portafolios bajo principios SOLID.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bento-box-inner">
+                    <h3 class="bento-title-inner title-gradient">Proceso</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem;">Modelado de base de datos relacional (3FN), implementación de patrones MVC y DAO para una arquitectura desacoplada.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Resultados</h3>
+                    <ul class="custom-check-list">
+                      <li>Sistema estructurado en MVC/DAO</li>
+                      <li>Persistencia en base de datos MySQL</li>
+                      <li>Normalización completa de datos</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Responsabilidades</h3>
+                    <ul class="custom-arrow-list">
+                      <li>Modelado de Entidad-Relación</li>
+                      <li>Desarrollo de lógica CRUD en Python</li>
+                      <li>Gestión de transacciones SQL</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="quote-box-inner mt-4 mb-4">
+                "ArgBroker demuestra cómo estructurar aplicaciones con buenas prácticas de programación, logrando un
+                código limpio, mantenible y escalable."
+              </div>
+              <div class="text-end mt-4 pt-3 border-top" style="border-color: var(--glass-border) !important;">
+                <button type="button" class="btn btn-primary-solid" data-bs-dismiss="modal">Volver</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: ProfeSort -->
+  <div class="modal fade modal-portfolio" id="modal-profesort" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content glass-effect"
+        style="border: 1px solid rgba(78, 205, 196, 0.3); border-radius: 20px; overflow: hidden; background: var(--glass-bg);">
+        <div class="modal-body p-0">
+          <div class="p-4 p-md-5 border-bottom d-flex justify-content-between align-items-start"
+            style="border-color: var(--glass-border) !important;">
+            <div>
+              <h2 class="title-gradient"
+                style="font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem; display: inline-block;">ProfeSort —
+                Plan FinEs</h2>
+              <p style="font-size: 1.1rem; color: var(--text-secondary); margin: 0;">Sistema digital integral para el
+                Plan FinEs, que optimiza la gestión administrativa y académica.</p>
+            </div>
+            <button type="button" class="btn-close btn-close-white ms-3 mt-1" data-bs-dismiss="modal" aria-label="Close"
+              style="flex-shrink: 0;"></button>
+          </div>
+          <div class="row g-0">
+            <div class="col-lg-4 p-4 p-md-5 border-end sidebar-left"
+              style="border-color: var(--glass-border) !important;">
+              <img src="img/profesort.jpg" alt="ProfeSort App"
+                style="width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: top; border-radius: 12px; margin-bottom: 2rem; border: 1px solid var(--glass-border);">
+              <div class="mb-4">
+                <p
+                  style="color: var(--text-secondary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">
+                  Rol</p>
+                <p style="color: var(--text-primary);">Desarrolladora Fullstack & Scrum Master (Equipo ProCoders)</p>
+              </div>
+              <hr style="border-color: var(--glass-border); margin: 1.5rem 0;">
+              <div class="mb-4">
+                <h4 class="title-gradient" style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">Tecnologías
+                  utilizadas</h4>
+                <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                  <div class="tech-detail-pill"><span class="tech-name">DJANGO</span> — BACKEND API REST</div>
+                  <div class="tech-detail-pill"><span class="tech-name">ANGULAR</span> — FRONTEND SPA</div>
+                  <div class="tech-detail-pill"><span class="tech-name">POSTGRESQL</span> — BASE DE DATOS</div>
+                  <div class="tech-detail-pill"><span class="tech-name">SCRUM</span> — METODOLOGÍAS ÁGILES</div>
+                </div>
+              </div>
+              <a href="https://github.com/ProCoders-ISPC/ProfeSort" target="_blank"
+                class="btn-primary-solid w-100 justify-content-center mt-3" style="font-size: 1.1rem;">Ver Repositorio
+                en GitHub</a>
+            </div>
+            <div class="col-lg-8 p-4 p-md-5">
+              <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                  <div class="bento-box-inner">
+                    <h3 class="bento-title-inner title-gradient">Objetivo</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem;">Optimizar procesos del Plan FinEs mediante una plataforma web integral para gestión de alumnos y docentes.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bento-box-inner">
+                    <h3 class="bento-title-inner title-gradient">Proceso</h3>
+                    <p style="color: var(--text-primary); font-size: 0.9rem;">Diseño de arquitectura MVC, maquetación responsiva con Angular y desarrollo de lógica backend en Django.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Resultados</h3>
+                    <ul class="custom-check-list">
+                      <li>Autenticación segura basada en roles</li>
+                      <li>Paneles dinámicos para materias</li>
+                      <li>API RESTful conectada con UI</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="bento-box-inner h-100">
+                    <h3 class="bento-title-inner title-gradient">Responsabilidades</h3>
+                    <ul class="custom-arrow-list">
+                      <li>Desarrollo de API con Django</li>
+                      <li>Integración en Angular para UI</li>
+                      <li>Flujos de registro de usuarios</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="quote-box-inner mt-4 mb-4">
+                "ProfeSort transforma la gestión académica tradicional en una experiencia digital fluida, facilitando la
+                toma de decisiones con datos confiables."
+              </div>
+              <div class="text-end mt-4 pt-3 border-top" style="border-color: var(--glass-border) !important;">
+                <button type="button" class="btn btn-primary-solid" data-bs-dismiss="modal">Volver</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Política de Privacidad -->
+  <div class="modal fade modal-portfolio" id="modal-privacidad" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content glass-effect" style="border: 1px solid rgba(78, 205, 196, 0.3); border-radius: 20px; overflow: hidden; background: var(--glass-bg);">
+        <div class="modal-header border-bottom p-4" style="border-color: var(--glass-border) !important;">
+          <h2 class="title-gradient m-0 text-center w-100" style="font-size: 1.8rem; font-weight: 700;">Política de Privacidad</h2>
+          <button type="button" class="btn-close btn-close-white position-absolute end-0 me-4" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 p-md-5 text-center">
+          <p style="font-size: 1.05rem; color: var(--text-primary); margin-bottom: 2rem;">
+            Tu privacidad es importante para mí. Aquí explico cómo recopilo, uso y protejo tus datos personales cuando visitas mi portafolio.
+          </p>
+          <ul class="text-start d-inline-block" style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 2rem; max-width: 600px;">
+            <li>No comparto tu información con terceros.</li>
+            <li>Solo recopilo los datos necesarios (como tu mensaje y método de contacto) para responder tus consultas.</li>
+            <li>Puedes solicitar la eliminación de tu mensaje en cualquier momento contactándome directamente.</li>
+          </ul>
+          <p style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+            Cuando usas el botón de envío rápido por WhatsApp o correo electrónico, los datos se manejan a través de sus respectivas plataformas (WhatsApp Inc. o tu proveedor de email), rigiéndose por sus políticas.
+          </p>
+          <p style="font-size: 1rem; color: var(--text-primary); font-weight: 500;">
+            Si tienes dudas sobre esta política, contáctame a través del formulario o WhatsApp.
+          </p>
+          <div class="mt-4 pt-3 border-top" style="border-color: var(--glass-border) !important;">
+            <button type="button" class="btn btn-primary-solid px-4" data-bs-dismiss="modal">Entendido</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Términos y Condiciones -->
+  <div class="modal fade modal-portfolio" id="modal-terminos" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content glass-effect" style="border: 1px solid rgba(78, 205, 196, 0.3); border-radius: 20px; overflow: hidden; background: var(--glass-bg);">
+        <div class="modal-header border-bottom p-4" style="border-color: var(--glass-border) !important;">
+          <h2 class="title-gradient m-0 text-center w-100" style="font-size: 1.8rem; font-weight: 700;">Términos y Condiciones</h2>
+          <button type="button" class="btn-close btn-close-white position-absolute end-0 me-4" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 p-md-5 text-center">
+          <p style="font-size: 1.05rem; color: var(--text-primary); margin-bottom: 2rem;">
+            Al usar este sitio web, aceptas los siguientes términos y condiciones:
+          </p>
+          <ul class="text-start d-inline-block" style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 2rem; max-width: 600px;">
+            <li>El contenido es solo informativo y puede cambiar sin previo aviso.</li>
+            <li>No nos responsabilizamos por el uso que hagas de la información publicada.</li>
+            <li>El diseño y contenido están protegidos por derechos de autor.</li>
+          </ul>
+          <p style="font-size: 1rem; color: var(--text-primary); font-weight: 500;">
+            Para más información, contáctanos directamente.
+          </p>
+          <div class="mt-4 pt-3 border-top" style="border-color: var(--glass-border) !important;">
+            <button type="button" class="btn btn-primary-solid px-4" data-bs-dismiss="modal">Aceptar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/bubbles.js"></script>
+  <script>
+    // Función para enviar mensaje rápido por WhatsApp
+    function sendQuickMessage() {
+      const idea = document.getElementById('quickIdea').value;
+      const contact = document.getElementById('quickContact').value;
+      
+      if (!idea) {
+        alert("Por favor, cuéntame un poco de tu idea antes de enviar.");
+        return;
       }
-
-      createParticles();
-
-      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener("click", function (e) {
-          e.preventDefault();
-          const target = document.querySelector(this.getAttribute("href"));
-          if (target) {
-            target.scrollIntoView({
-              behavior: "smooth",
-            });
-          }
-        });
-      });
-    </script>
-  </body>
+      
+      let text = "¡Hola Karina! Te escribo desde tu portafolio.%0A%0A";
+      text += "*Mi proyecto:* " + idea + "%0A";
+      if (contact) {
+        text += "*Mi contacto:* " + contact;
+      }
+      
+      window.open("https://wa.me/5493547459003?text=" + text, "_blank");
+    }
+  </script>
+</body>
 </html>
